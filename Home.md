@@ -3,7 +3,7 @@ Bienvenido al repositorio de prueba
 El index solo hace referencia a la página The Doors ;)
 
 ```html
-<p>HOLA</p>
+<p>thedoors.html</p>
 
 ```
 
